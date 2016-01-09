@@ -6,3 +6,5 @@
 
 A few examples on working with Range can be found [here](https://msdn.microsoft.com/en-us/library/office/ff838238.aspx)
 
+
+For Loop & Iterable data structures in VB - [here](https://msdn.microsoft.com/en-us/library/5ebk1751.aspx)
