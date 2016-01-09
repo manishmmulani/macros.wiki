@@ -4,3 +4,5 @@
 **Alt + F8** -> Opens a dialog showing Macros in the workbook
 
 
+A few examples on working with Range can be found [here](https://msdn.microsoft.com/en-us/library/office/ff838238.aspx)
+
